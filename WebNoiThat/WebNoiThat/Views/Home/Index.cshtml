@@ -1,0 +1,74 @@
+﻿@{
+    ViewData["Title"] = "Nội Thất";
+}
+
+<!-- SLIDER -->
+<div id="homeSlider" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="~/images/slide1.jpg" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/slide2.jpg" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+            <img src="~/images/slide3.jpg" class="d-block w-100" />
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- DANH MỤC -->
+<section class="container my-5">
+    <h3 class="section-title mb-4">Danh mục nổi bật</h3>
+    <div class="row text-center">
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Sofa</div></div>
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Bàn ăn</div></div>
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Giường ngủ</div></div>
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Ghế</div></div>
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Đèn</div></div>
+        <div class="col-6 col-md-2 mb-3"><div class="category-box">Trang trí</div></div>
+    </div>
+</section>
+
+<!-- SẢN PHẨM -->
+<section class="container my-5">
+    <h3 class="section-title mb-4">Sản phẩm mới</h3>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card product-card">
+                <img src="~/images/p1.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h6>Decor Statue</h6>
+                    <p class="price">3,740,000 VND</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card">
+                <img src="~/images/p2.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h6>Glass Vase</h6>
+                    <p class="price">4,930,000 VND</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card">
+                <img src="~/images/p3.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h6>Table Lamp</h6>
+                    <p class="price">6,205,000 VND</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

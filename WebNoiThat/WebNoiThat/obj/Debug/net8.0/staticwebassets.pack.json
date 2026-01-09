@@ -1,0 +1,417 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\WebNoiThat.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WebNoiThat.yefyx8zfpu.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\css\\custom.css",
+      "PackagePath": "staticwebassets\\css\\custom.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\about-1.jpg",
+      "PackagePath": "staticwebassets\\images\\about-1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\about-2.jpg",
+      "PackagePath": "staticwebassets\\images\\about-2.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\about-3.jpg",
+      "PackagePath": "staticwebassets\\images\\about-3.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\about-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\about-banner.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\design-1.jpg",
+      "PackagePath": "staticwebassets\\images\\design-1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\design-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\design-banner.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\design-bedroom.jpg",
+      "PackagePath": "staticwebassets\\images\\design-bedroom.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\design-dining.jpg",
+      "PackagePath": "staticwebassets\\images\\design-dining.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\design-living.jpg",
+      "PackagePath": "staticwebassets\\images\\design-living.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-1.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-2.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-2.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-3.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-3.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-4.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-4.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-5.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-5.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-6.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-6.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-banner.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\inspire-featured.jpg",
+      "PackagePath": "staticwebassets\\images\\inspire-featured.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p1.jpg",
+      "PackagePath": "staticwebassets\\images\\p1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p10.jpg",
+      "PackagePath": "staticwebassets\\images\\p10.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p2.jpg",
+      "PackagePath": "staticwebassets\\images\\p2.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p3.jpg",
+      "PackagePath": "staticwebassets\\images\\p3.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p4.jpg",
+      "PackagePath": "staticwebassets\\images\\p4.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p5.jpg",
+      "PackagePath": "staticwebassets\\images\\p5.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p6.jpg",
+      "PackagePath": "staticwebassets\\images\\p6.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p7.jpg",
+      "PackagePath": "staticwebassets\\images\\p7.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p8.jpg",
+      "PackagePath": "staticwebassets\\images\\p8.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\p9.jpg",
+      "PackagePath": "staticwebassets\\images\\p9.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\promo-1.jpg",
+      "PackagePath": "staticwebassets\\images\\promo-1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\promo-2.jpg",
+      "PackagePath": "staticwebassets\\images\\promo-2.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\promo-3.jpg",
+      "PackagePath": "staticwebassets\\images\\promo-3.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\promo-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\promo-banner.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\promo-highlight.jpg",
+      "PackagePath": "staticwebassets\\images\\promo-highlight.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\shop-banner.jpg",
+      "PackagePath": "staticwebassets\\images\\shop-banner.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\slide1.jpg",
+      "PackagePath": "staticwebassets\\images\\slide1.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\slide2.jpg",
+      "PackagePath": "staticwebassets\\images\\slide2.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\images\\slide3.jpg",
+      "PackagePath": "staticwebassets\\images\\slide3.jpg"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebNoiThat.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebNoiThat.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WebNoiThat.props",
+      "PackagePath": "build\\WebNoiThat.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WebNoiThat.props",
+      "PackagePath": "buildMultiTargeting\\WebNoiThat.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WebNoiThat.props",
+      "PackagePath": "buildTransitive\\WebNoiThat.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

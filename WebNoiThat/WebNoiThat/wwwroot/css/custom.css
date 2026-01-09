@@ -1,0 +1,447 @@
+﻿/* ===== GLOBAL ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff;
+}
+
+main {
+    padding-bottom: 40px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-left: 4px solid #000;
+    padding-left: 10px;
+}
+
+/* ===== CATEGORY ===== */
+.category-box {
+    border: 1px solid #e0e0e0;
+    padding: 18px 10px;
+    background: #f8f8f8;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+    .category-box:hover {
+        background: #000;
+        color: #fff;
+        transform: translateY(-3px);
+    }
+
+/* ===== PRODUCT ===== */
+.product-card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+    .product-card:hover {
+        transform: translateY(-6px);
+    }
+
+    .product-card img {
+        height: 240px;
+        object-fit: cover;
+    }
+
+    .product-card h6 {
+        margin-top: 10px;
+        font-weight: 600;
+    }
+
+.price {
+    color: #b02a37;
+    font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #1f2428;
+    font-size: 14px;
+}
+
+    .footer h5 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+/* ===== ABOUT HERO ===== */
+.about-hero {
+    height: 420px;
+    background: url("/images/about-banner.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+    .about-hero .overlay {
+        background: rgba(0,0,0,0.45);
+        height: 100%;
+    }
+
+.about-title {
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.about-subtitle {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ===== CORE VALUES ===== */
+.core-box {
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    transition: 0.3s;
+}
+
+    .core-box:hover {
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        transform: translateY(-5px);
+    }
+
+/* ===== COMMITMENT ===== */
+.about-commitment {
+    background: url("/images/about-3.jpg") center/cover no-repeat;
+    padding: 80px 0;
+}
+
+    .about-commitment h2 {
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+/* ===== PROMOTION HERO ===== */
+.promo-hero {
+    height: 420px;
+    background: url("/images/promo-banner.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+    .promo-hero .overlay {
+        background: rgba(0,0,0,0.45);
+        height: 100%;
+    }
+
+.promo-title {
+    font-size: 46px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.promo-subtitle {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ===== PROMO CARD ===== */
+.promo-card {
+    border: none;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+    .promo-card:hover {
+        transform: translateY(-6px);
+    }
+
+    .promo-card h5 {
+        font-weight: 600;
+    }
+
+.promo-time {
+    font-size: 13px;
+    color: #888;
+}
+
+/* ===== HIGHLIGHT ===== */
+.promo-highlight {
+    background: #1f2428;
+    padding: 70px 0;
+}
+
+    .promo-highlight h2 {
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+/* ===== CONDITIONS ===== */
+.promo-conditions li {
+    margin-bottom: 8px;
+}
+
+/* ===== PRODUCT HERO ===== */
+.product-hero {
+    height: 320px;
+    background: url("/images/product-banner.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+    .product-hero .overlay {
+        background: rgba(0,0,0,0.45);
+        height: 100%;
+    }
+
+.product-title {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* ===== FILTER ===== */
+.filter-box {
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+}
+
+.category-filter li {
+    margin-bottom: 10px;
+}
+
+.category-filter a {
+    text-decoration: none;
+    color: #333;
+}
+
+    .category-filter a:hover {
+        font-weight: 600;
+    }
+
+.product-item {
+    border: 1px solid #eee;
+    background: #fff;
+    transition: 0.3s;
+}
+
+    .product-item:hover {
+        box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+        transform: translateY(-6px);
+    }
+
+.product-img {
+    position: relative;
+    overflow: hidden;
+}
+
+    .product-img img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+
+.product-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.product-img:hover .product-overlay {
+    opacity: 1;
+}
+
+.product-info {
+    padding: 15px 10px;
+}
+
+.price {
+    color: #b02a37;
+    font-weight: 600;
+}
+
+/* ===== SIDEBAR DANH MỤC ===== */
+.filter-box {
+    border: 1px solid #e6e6e6;
+    padding: 15px;
+    font-size: 14px;
+}   
+
+.category-filter li {
+    margin-bottom: 8px;
+}
+
+.category-filter a {
+    text-decoration: none;
+    color: #333;
+}
+
+    .category-filter a:hover {
+        font-weight: 600;
+    }
+
+/* Giữ chiều cao sidebar gọn */
+.filter-box h6 {
+    font-size: 15px;
+}
+/* ===== SHOP HERO ===== */
+.shop-hero {
+    height: 320px;
+    background: url("/images/shop-banner.jpg") center / cover no-repeat;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.shop-overlay {
+    background: rgba(0,0,0,0.45);
+    height: 100%;
+}
+
+.shop-title {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.shop-subtitle {
+    font-size: 16px;
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+/* ===== DESIGN HERO ===== */
+.design-hero {
+    height: 360px;
+    background-image: url("/images/design-banner.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.design-overlay {
+    background: rgba(0,0,0,0.45);
+    height: 100%;
+}
+
+.design-title {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.design-subtitle {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* ===== DESIGN CARD ===== */
+.design-card {
+    background: #fff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+    .design-card img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+
+    .design-card h6 {
+        padding: 15px 0;
+        font-weight: 600;
+    }
+
+    .design-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    }
+
+/* ===== PROCESS ===== */
+.process-box span {
+    display: inline-block;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ===== CTA ===== */
+.design-cta {
+    background: #1f2428;
+    padding: 70px 0;
+}
+
+/* ===== HERO ===== */
+.inspire-hero {
+    height: 340px;
+    background-image: url("/images/inspire-banner.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.inspire-overlay {
+    background: rgba(0,0,0,0.45);
+    height: 100%;
+}
+
+.inspire-title {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.inspire-subtitle {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* ===== FEATURED ===== */
+.featured-post {
+    position: relative;
+}
+
+    .featured-post img {
+        height: 360px;
+        object-fit: cover;
+    }
+
+.featured-content {
+    margin-top: 15px;
+}
+
+/* ===== CARD ===== */
+.inspire-card {
+    background: #fff;
+    transition: 0.3s;
+}
+
+    .inspire-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .inspire-card:hover {
+        box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+        transform: translateY(-6px);
+    }
+
+.inspire-info {
+    padding: 12px;
+}
+
+    .inspire-info h6 {
+        font-weight: 600;
+    }
+
+/* ===== SIDEBAR ===== */
+.inspire-sidebar {
+    border: 1px solid #e6e6e6;
+    padding: 15px;
+    font-size: 14px;
+}

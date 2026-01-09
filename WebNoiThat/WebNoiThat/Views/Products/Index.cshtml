@@ -1,0 +1,84 @@
+﻿@* @*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@{
+    ViewData["Title"] = "Cửa hàng";
+
+    var products = new[]
+    {
+        new { Name="Sofa Nordic", Price="18,500,000", Img="p1.jpg" },
+        new { Name="Sofa Modern L", Price="25,900,000", Img="p2.jpg" },
+        new { Name="Bàn ăn gỗ sồi", Price="14,200,000", Img="p3.jpg" },
+        new { Name="Ghế ăn Scandinavian", Price="3,200,000", Img="p4.jpg" },
+        new { Name="Giường ngủ Queen", Price="22,800,000", Img="p5.jpg" },
+        new { Name="Tủ trang trí", Price="9,500,000", Img="p6.jpg" },
+        new { Name="Đèn sàn decor", Price="6,400,000", Img="p7.jpg" },
+        new { Name="Bàn trà đá", Price="7,800,000", Img="p8.jpg" },
+        new { Name="Ghế thư giãn", Price="11,900,000", Img="p9.jpg" },
+        new { Name="Decor tượng nghệ thuật", Price="4,600,000", Img="p10.jpg" }
+    };
+}
+
+<!-- ===== BANNER CỬA HÀNG ===== -->
+<section class="shop-hero">
+    <div class="shop-overlay">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="text-white">
+                <h1 class="shop-title">CỬA HÀNG</h1>
+                <p class="shop-subtitle">
+                    Nội thất cao cấp – Không gian sống tinh tế
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="container my-5">
+    <div class="row">
+        <!-- SIDEBAR -->
+        <aside class="col-lg-2 col-md-3 mb-4">
+            <div class="filter-box">
+                <h6 class="mb-3 fw-bold">Danh mục</h6>
+                <ul class="list-unstyled category-filter">
+                    <li><a href="#">Sofa</a></li>
+                    <li><a href="#">Bàn ăn</a></li>
+                    <li><a href="#">Giường ngủ</a></li>
+                    <li><a href="#">Ghế</a></li>
+                    <li><a href="#">Đèn</a></li>
+                    <li><a href="#">Trang trí</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- PRODUCTS -->
+        <div class="col-lg-10 col-md-9">
+            <div class="row g-4">
+
+                @foreach (var p in products)
+                {
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-item">
+                            <div class="product-img">
+                                <img src="~/images/@p.Img" alt="@p.Name">
+                                <div class="product-overlay">
+                                    <a class="btn btn-light btn-sm">Xem chi tiết</a>
+                                </div>
+                            </div>
+                            <div class="product-info text-center">
+                                <h6>@p.Name</h6>
+                                <p class="price">@p.Price VND</p>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+

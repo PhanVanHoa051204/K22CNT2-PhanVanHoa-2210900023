@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Nhà Xinh</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="~/css/custom.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- HEADER -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" asp-controller="Home" asp-action="Index">NHÀ XINH</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="About" asp-action="Index">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Promotion" asp-action="Index">Khuyến mãi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Products" asp-action="Index">Sản phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Design" asp-action="Index">Thiết kế nội thất</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Inspiration" asp-action="Index">Góc cảm hứng</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Tìm kiếm">
+                    <a class="btn btn-outline-dark btn-sm">Giỏ hàng</a>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="container-fluid mt-5 pt-4">
+        @RenderBody()
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer bg-dark text-white mt-auto">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Về Nhà Xinh</h5>
+                    <p>Nội thất cao cấp – Thiết kế tinh tế – Chất lượng bền vững.</p>
+                </div>
+                <div class="col-md-6">
+                    <h5>Liên hệ</h5>
+                    <p>Hotline: 0345033641</p>
+                    <p>Email: support@nhaxinhcom.vn</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/main.js" asp-append-version="true"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

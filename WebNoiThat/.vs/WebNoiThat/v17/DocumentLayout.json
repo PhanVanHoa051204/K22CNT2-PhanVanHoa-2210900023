@@ -1,0 +1,386 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TTTN\\Project TTTN\\WebNoiThat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\wwwroot\\css\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\wwwroot\\css\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\inspiration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\inspiration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\design\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\design\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\promotion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\promotion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\aboutcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\aboutcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\inspirationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\inspirationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\designcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\designcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\promotioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\promotioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|d:\\tttn\\project tttn\\webnoithat\\webnoithat\\data\\nhaxinhdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6491BF27-A9C7-42CB-A8F3-FF11493FEA8A}|WebNoiThat\\WebNoiThat.csproj|solutionrelative:webnoithat\\data\\nhaxinhdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Inspiration\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Inspiration\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Inspiration\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Inspiration\\Index.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwEgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T15:42:18.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InspirationController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\InspirationController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\InspirationController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\InspirationController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\InspirationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:42:11.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Design\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Design\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Design\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Design\\Index.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwFwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T15:41:46.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutController .cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\AboutController .cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\AboutController .cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\AboutController .cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\AboutController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:37:42.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\About\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\About\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T15:37:58.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "custom.css",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\css\\custom.css",
+              "RelativeDocumentMoniker": "WebNoiThat\\wwwroot\\css\\custom.css",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\wwwroot\\css\\custom.css",
+              "RelativeToolTip": "WebNoiThat\\wwwroot\\css\\custom.css",
+              "ViewState": "AgIAAJUBAAAAAAAAAAAkwKgBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-09T10:30:17.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:21:11.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Promotion\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Promotion\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Promotion\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Promotion\\Index.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwDoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T15:39:06.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T15:41:11.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DesignController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\DesignController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\DesignController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\DesignController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\DesignController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:41:39.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:41:04.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PromotionController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\PromotionController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\PromotionController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\PromotionController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\PromotionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T15:38:54.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:16:12.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:23:39.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:22:24.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "WebNoiThat\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-09T10:21:00.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T09:06:56.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\appsettings.json",
+              "RelativeDocumentMoniker": "WebNoiThat\\appsettings.json",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\appsettings.json",
+              "RelativeToolTip": "WebNoiThat\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T08:44:38.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebNoiThat\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:39:46.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebNoiThat\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebNoiThat\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:16:21.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NhaXinhDbContext.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Data\\NhaXinhDbContext.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Data\\NhaXinhDbContext.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Data\\NhaXinhDbContext.cs",
+              "RelativeToolTip": "WebNoiThat\\Data\\NhaXinhDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:48:12.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Program.cs",
+              "RelativeDocumentMoniker": "WebNoiThat\\Program.cs",
+              "ToolTip": "D:\\TTTN\\Project TTTN\\WebNoiThat\\WebNoiThat\\Program.cs",
+              "RelativeToolTip": "WebNoiThat\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:39:10.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
